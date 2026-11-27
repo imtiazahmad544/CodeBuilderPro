@@ -1,0 +1,22 @@
+{
+  "project": "Sample — Three Beats",
+  "language": "en",
+  "entries": [
+    {
+      "image": "1.jpg",
+      "text": "First, the idea looks simple.",
+      "animation": "zoom_in"
+    },
+    {
+      "image": "2.png",
+      "text": "Then the work gets harder than anyone expected.",
+      "animation": "slide_from_left"
+    },
+    {
+      "image": "3.jpg",
+      "text": "But the ones who keep going are the ones who finish.",
+      "animation": "zoom_in_bottom_right",
+      "hold": 0.5
+    }
+  ]
+}

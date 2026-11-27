@@ -1,0 +1,21 @@
+# Pinned dependencies for Image-to-Video Pipeline v3 (Python 3.12.x or 3.13)
+#
+# SAFE to pip-install on Colab. These are the non-TTS deps only.
+# Do NOT add kokoro, chatterbox-tts, torch or torchaudio here:
+#   - torch / torchaudio / numpy are provided by the Colab runtime and must
+#     NEVER be reinstalled (a plain `pip install chatterbox-tts` hard-pins
+#     torch==2.6.0 and would replace the runtime's torch).
+#   - numpy is NOT listed here on purpose: the runtime provides it and the
+#     constraints file pins it. numpy==1.26.4 was removed 2026-11-27 — it
+#     has no Python 3.13 wheel and conflicts with the runtime's numpy 2.x,
+#     which made this whole file fail on Colab 3.13 (exit 1).
+#   - kokoro <=0.9.4 and misaki >=0.9.4 declare Requires-Python <3.13, so a
+#     plain `pip install kokoro` fails on Colab's Python 3.13 runtime, and
+#     `--no-deps` alone does NOT bypass that (proven 2026-11-27).
+#   Both engines are installed by notebook Cell 1 through
+#   image2video/install.py (constraints file + --no-deps +
+#   --ignore-requires-python on 3.13 + probes). Run the notebook; do not
+#   install TTS from this file.
+Pillow==11.1.0
+ipywidgets==8.1.5
+pytest==8.3.5

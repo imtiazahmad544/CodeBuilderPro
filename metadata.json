@@ -1,0 +1,6 @@
+{
+  "name": "Image2Video Studio",
+  "description": "GPU-accelerated narrated image-to-video pipeline with Ken Burns motion presets, ASS karaoke and side-stack captions, and Google Colab notebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

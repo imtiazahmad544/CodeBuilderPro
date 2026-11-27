@@ -1,0 +1,13 @@
+{
+  "resolution": "720p",
+  "tts_engine": "kokoro",
+  "voice": "af_bella",
+  "tts_speed": 1.0,
+  "animation_mode": "per_image",
+  "transition": "fade",
+  "caption_font": "Anton",
+  "caption_box_color": "black_70",
+  "caption_word_color": "yellow",
+  "caption_base_color": "white",
+  "caption_position": "bottom"
+}
